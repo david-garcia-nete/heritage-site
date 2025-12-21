@@ -3,21 +3,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Heritage Language &amp; Notary Solutions | Williamsburg, VA</title>
+  <title data-i18n="meta.title.home">Heritage Language &amp; Notary Solutions | Williamsburg, VA</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header class="header">
     <div class="container nav">
       <a class="logo active" href="index.html">Heritage Language &amp; Notary Solutions</a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="services.html">Services</a>
-        <a href="about.html">About</a>
-        <a href="faq.html">FAQ</a>
-        <a href="contact.html">Contact</a>
+      <nav class="nav-links" aria-label="Primary" data-i18n="common.navAriaLabel" data-i18n-attr="aria-label">
+        <a href="services.html" data-i18n="common.nav.services">Services</a>
+        <a href="about.html" data-i18n="common.nav.about">About</a>
+        <a href="faq.html" data-i18n="common.nav.faq">FAQ</a>
+        <a href="contact.html" data-i18n="common.nav.contact">Contact</a>
       </nav>
-      <div class="nav-cta">
-        <a class="btn btn--primary" href="contact.html">Book Appointment</a>
+      <div class="nav-actions">
+        <div class="lang-toggle" role="group" aria-label="Language selection" data-i18n="common.languageToggleLabel" data-i18n-attr="aria-label">
+          <button class="lang-toggle__btn" type="button" data-lang="en" aria-pressed="false" data-i18n="common.languageToggleEnglish" data-i18n-attr="aria-label">EN</button>
+          <button class="lang-toggle__btn" type="button" data-lang="es" aria-pressed="false" data-i18n="common.languageToggleSpanish" data-i18n-attr="aria-label">ES</button>
+        </div>
+        <div class="nav-cta">
+          <a class="btn btn--primary" href="contact.html" data-i18n="common.bookAppointment">Book Appointment</a>
+        </div>
       </div>
     </div>
   </header>
@@ -26,19 +32,19 @@
     <section class="page-hero">
       <div class="container page-hero__content">
         <div>
-          <p class="section-label">Williamsburg, VA</p>
-          <h1>Trusted support for notary and language needs.</h1>
-          <p>
+          <p class="section-label" data-i18n="home.heroLabel">Williamsburg, VA</p>
+          <h1 data-i18n="home.heroTitle">Trusted support for notary and language needs.</h1>
+          <p data-i18n="home.heroSubtitle">
             Heritage Language &amp; Notary Solutions delivers steady, respectful guidance for everyday
             documents, communication, and appointments.
           </p>
           <div class="hero-actions">
-            <a class="btn btn--primary" href="contact.html">Book Appointment</a>
-            <a class="btn btn--ghost" href="contact.html">Call / Text</a>
+            <a class="btn btn--primary" href="contact.html" data-i18n="common.bookAppointment">Book Appointment</a>
+            <a class="btn btn--ghost" href="contact.html" data-i18n="common.callText">Call / Text</a>
           </div>
         </div>
         <div class="page-hero__aside">
-          <p>
+          <p data-i18n="home.heroAside">
             Expect a calm, organized experience with clear next steps. We focus on preparation, timing, and
             details so you can move forward confidently.
           </p>
@@ -50,23 +56,23 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <p class="section-label">Services</p>
-            <h2>Services built for clarity and confidence.</h2>
-            <p>Dependable support for notarization, language help, and document guidance.</p>
+            <p class="section-label" data-i18n="home.servicesLabel">Services</p>
+            <h2 data-i18n="home.servicesTitle">Services built for clarity and confidence.</h2>
+            <p data-i18n="home.servicesIntro">Dependable support for notarization, language help, and document guidance.</p>
           </div>
         </div>
         <div class="card-grid">
           <article class="card">
-            <h3>Notary Services</h3>
-            <p>Prompt, professional notary support for everyday documents, signatures, and official forms.</p>
+            <h3 data-i18n="home.cardNotaryTitle">Notary Services</h3>
+            <p data-i18n="home.cardNotaryBody">Prompt, professional notary support for everyday documents, signatures, and official forms.</p>
           </article>
           <article class="card">
-            <h3>Language Support</h3>
-            <p>Clear communication help for multilingual households, appointments, and document review.</p>
+            <h3 data-i18n="home.cardLanguageTitle">Language Support</h3>
+            <p data-i18n="home.cardLanguageBody">Clear communication help for multilingual households, appointments, and document review.</p>
           </article>
           <article class="card">
-            <h3>Document Guidance</h3>
-            <p>Non-attorney assistance with organizing documents and understanding next steps.</p>
+            <h3 data-i18n="home.cardDocumentTitle">Document Guidance</h3>
+            <p data-i18n="home.cardDocumentBody">Non-attorney assistance with organizing documents and understanding next steps.</p>
           </article>
         </div>
       </div>
@@ -76,12 +82,12 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <p class="section-label">Heritage Approach</p>
-            <h2>Local, discreet, and client-focused.</h2>
+            <p class="section-label" data-i18n="home.approachLabel">Heritage Approach</p>
+            <h2 data-i18n="home.approachTitle">Local, discreet, and client-focused.</h2>
           </div>
         </div>
         <div class="highlight">
-          <p>
+          <p data-i18n="home.approachBody">
             Serving Williamsburg and surrounding communities, we prioritize respectful communication,
             flexible scheduling, and a calm experience that puts your needs first.
           </p>
@@ -92,9 +98,14 @@
 
   <footer class="footer">
     <div class="container footer-content">
-      <p>Heritage Language &amp; Notary Solutions • Williamsburg, VA</p>
-      <p>Phone: (000) 000-0000 • Email: hello@example.com</p>
+      <p data-i18n="common.footerLine">Heritage Language &amp; Notary Solutions • Williamsburg, VA</p>
+      <p>
+        <span data-i18n="common.phoneLabel">Phone:</span> (000) 000-0000 •
+        <span data-i18n="common.emailLabel">Email:</span> hello@example.com
+      </p>
     </div>
   </footer>
+  <script src="assets/i18n.js"></script>
+  <script src="assets/app.js"></script>
 </body>
 </html>

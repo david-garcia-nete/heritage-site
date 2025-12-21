@@ -3,21 +3,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About | Heritage Language &amp; Notary Solutions</title>
+  <title data-i18n="meta.title.about">About | Heritage Language &amp; Notary Solutions</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header class="header">
     <div class="container nav">
       <a class="logo" href="index.html">Heritage Language &amp; Notary Solutions</a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="services.html">Services</a>
-        <a class="active" href="about.html">About</a>
-        <a href="faq.html">FAQ</a>
-        <a href="contact.html">Contact</a>
+      <nav class="nav-links" aria-label="Primary" data-i18n="common.navAriaLabel" data-i18n-attr="aria-label">
+        <a href="services.html" data-i18n="common.nav.services">Services</a>
+        <a class="active" href="about.html" data-i18n="common.nav.about">About</a>
+        <a href="faq.html" data-i18n="common.nav.faq">FAQ</a>
+        <a href="contact.html" data-i18n="common.nav.contact">Contact</a>
       </nav>
-      <div class="nav-cta">
-        <a class="btn btn--primary" href="contact.html">Book Appointment</a>
+      <div class="nav-actions">
+        <div class="lang-toggle" role="group" aria-label="Language selection" data-i18n="common.languageToggleLabel" data-i18n-attr="aria-label">
+          <button class="lang-toggle__btn" type="button" data-lang="en" aria-pressed="false" data-i18n="common.languageToggleEnglish" data-i18n-attr="aria-label">EN</button>
+          <button class="lang-toggle__btn" type="button" data-lang="es" aria-pressed="false" data-i18n="common.languageToggleSpanish" data-i18n-attr="aria-label">ES</button>
+        </div>
+        <div class="nav-cta">
+          <a class="btn btn--primary" href="contact.html" data-i18n="common.bookAppointment">Book Appointment</a>
+        </div>
       </div>
     </div>
   </header>
@@ -26,12 +32,12 @@
     <section class="page-hero">
       <div class="container page-hero__content">
         <div>
-          <p class="section-label">About</p>
-          <h1>Rooted in Williamsburg, VA.</h1>
-          <p>Our mission is to make essential services feel approachable, organized, and respectful.</p>
+          <p class="section-label" data-i18n="about.heroLabel">About</p>
+          <h1 data-i18n="about.heroTitle">Rooted in Williamsburg, VA.</h1>
+          <p data-i18n="about.heroSubtitle">Our mission is to make essential services feel approachable, organized, and respectful.</p>
         </div>
         <div class="page-hero__aside">
-          <p>
+          <p data-i18n="about.heroAside">
             We combine local knowledge with careful coordination, so you always know what to expect before
             your appointment.
           </p>
@@ -43,23 +49,23 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <p class="section-label">Values</p>
-            <h2>Service grounded in trust and clarity.</h2>
-            <p>Every interaction is designed to keep your documents and questions organized.</p>
+            <p class="section-label" data-i18n="about.valuesLabel">Values</p>
+            <h2 data-i18n="about.valuesTitle">Service grounded in trust and clarity.</h2>
+            <p data-i18n="about.valuesIntro">Every interaction is designed to keep your documents and questions organized.</p>
           </div>
         </div>
         <div class="card-grid">
           <article class="card">
-            <h3>Client-first approach</h3>
-            <p>We prioritize clear communication and thoughtful support for every appointment.</p>
+            <h3 data-i18n="about.cardClientTitle">Client-first approach</h3>
+            <p data-i18n="about.cardClientBody">We prioritize clear communication and thoughtful support for every appointment.</p>
           </article>
           <article class="card">
-            <h3>Community focused</h3>
-            <p>Local knowledge helps us guide you through documents and logistical details.</p>
+            <h3 data-i18n="about.cardCommunityTitle">Community focused</h3>
+            <p data-i18n="about.cardCommunityBody">Local knowledge helps us guide you through documents and logistical details.</p>
           </article>
           <article class="card">
-            <h3>Reliable coordination</h3>
-            <p>Scheduling and follow-up are handled with care so your process stays on track.</p>
+            <h3 data-i18n="about.cardReliableTitle">Reliable coordination</h3>
+            <p data-i18n="about.cardReliableBody">Scheduling and follow-up are handled with care so your process stays on track.</p>
           </article>
         </div>
       </div>
@@ -69,14 +75,14 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <p class="section-label">What to Expect</p>
-            <h2>Appointments that respect your time.</h2>
+            <p class="section-label" data-i18n="about.expectLabel">What to Expect</p>
+            <h2 data-i18n="about.expectTitle">Appointments that respect your time.</h2>
           </div>
         </div>
         <ul class="list">
-          <li>Clear guidance on which documents to bring.</li>
-          <li>Friendly support for language and document questions.</li>
-          <li>Appointments that respect your time and privacy.</li>
+          <li data-i18n="about.expectItem1">Clear guidance on which documents to bring.</li>
+          <li data-i18n="about.expectItem2">Friendly support for language and document questions.</li>
+          <li data-i18n="about.expectItem3">Appointments that respect your time and privacy.</li>
         </ul>
       </div>
     </section>
@@ -84,9 +90,14 @@
 
   <footer class="footer">
     <div class="container footer-content">
-      <p>Heritage Language &amp; Notary Solutions • Williamsburg, VA</p>
-      <p>Phone: (000) 000-0000 • Email: hello@example.com</p>
+      <p data-i18n="common.footerLine">Heritage Language &amp; Notary Solutions • Williamsburg, VA</p>
+      <p>
+        <span data-i18n="common.phoneLabel">Phone:</span> (000) 000-0000 •
+        <span data-i18n="common.emailLabel">Email:</span> hello@example.com
+      </p>
     </div>
   </footer>
+  <script src="assets/i18n.js"></script>
+  <script src="assets/app.js"></script>
 </body>
 </html>

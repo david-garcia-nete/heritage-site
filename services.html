@@ -3,21 +3,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Services | Heritage Language &amp; Notary Solutions</title>
+  <title data-i18n="meta.title.services">Services | Heritage Language &amp; Notary Solutions</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header class="header">
     <div class="container nav">
       <a class="logo" href="index.html">Heritage Language &amp; Notary Solutions</a>
-      <nav class="nav-links" aria-label="Primary">
-        <a class="active" href="services.html">Services</a>
-        <a href="about.html">About</a>
-        <a href="faq.html">FAQ</a>
-        <a href="contact.html">Contact</a>
+      <nav class="nav-links" aria-label="Primary" data-i18n="common.navAriaLabel" data-i18n-attr="aria-label">
+        <a class="active" href="services.html" data-i18n="common.nav.services">Services</a>
+        <a href="about.html" data-i18n="common.nav.about">About</a>
+        <a href="faq.html" data-i18n="common.nav.faq">FAQ</a>
+        <a href="contact.html" data-i18n="common.nav.contact">Contact</a>
       </nav>
-      <div class="nav-cta">
-        <a class="btn btn--primary" href="contact.html">Book Appointment</a>
+      <div class="nav-actions">
+        <div class="lang-toggle" role="group" aria-label="Language selection" data-i18n="common.languageToggleLabel" data-i18n-attr="aria-label">
+          <button class="lang-toggle__btn" type="button" data-lang="en" aria-pressed="false" data-i18n="common.languageToggleEnglish" data-i18n-attr="aria-label">EN</button>
+          <button class="lang-toggle__btn" type="button" data-lang="es" aria-pressed="false" data-i18n="common.languageToggleSpanish" data-i18n-attr="aria-label">ES</button>
+        </div>
+        <div class="nav-cta">
+          <a class="btn btn--primary" href="contact.html" data-i18n="common.bookAppointment">Book Appointment</a>
+        </div>
       </div>
     </div>
   </header>
@@ -26,16 +32,16 @@
     <section class="page-hero">
       <div class="container page-hero__content">
         <div>
-          <p class="section-label">Services</p>
-          <h1>Clear, organized support for essential documents.</h1>
-          <p>Flexible options for notary appointments, language assistance, and document preparation support.</p>
+          <p class="section-label" data-i18n="services.heroLabel">Services</p>
+          <h1 data-i18n="services.heroTitle">Clear, organized support for essential documents.</h1>
+          <p data-i18n="services.heroSubtitle">Flexible options for notary appointments, language assistance, and document preparation support.</p>
           <div class="hero-actions">
-            <a class="btn btn--primary" href="contact.html">Book Appointment</a>
-            <a class="btn btn--ghost" href="contact.html">Ask a Question</a>
+            <a class="btn btn--primary" href="contact.html" data-i18n="common.bookAppointment">Book Appointment</a>
+            <a class="btn btn--ghost" href="contact.html" data-i18n="common.askQuestion">Ask a Question</a>
           </div>
         </div>
         <div class="page-hero__aside">
-          <p>
+          <p data-i18n="services.heroAside">
             Share your timeline and the type of documents you need help with. We will outline what to bring
             and confirm availability before your visit.
           </p>
@@ -47,37 +53,37 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <p class="section-label">Offerings</p>
-            <h2>Service offerings</h2>
-            <p>Flexible options to help you complete documents smoothly and communicate clearly.</p>
+            <p class="section-label" data-i18n="services.offeringsLabel">Offerings</p>
+            <h2 data-i18n="services.offeringsTitle">Service offerings</h2>
+            <p data-i18n="services.offeringsIntro">Flexible options to help you complete documents smoothly and communicate clearly.</p>
           </div>
         </div>
         <div class="card-grid">
           <article class="card">
-            <h3>Notary Appointments</h3>
-            <p>In-person notary services for general documents, affidavits, and acknowledgments.</p>
+            <h3 data-i18n="services.cardNotaryTitle">Notary Appointments</h3>
+            <p data-i18n="services.cardNotaryBody">In-person notary services for general documents, affidavits, and acknowledgments.</p>
             <ul class="list">
-              <li>Scheduled appointments</li>
-              <li>Mobile-friendly coordination</li>
-              <li>Detail-oriented review</li>
+              <li data-i18n="services.listNotary1">Scheduled appointments</li>
+              <li data-i18n="services.listNotary2">Mobile-friendly coordination</li>
+              <li data-i18n="services.listNotary3">Detail-oriented review</li>
             </ul>
           </article>
           <article class="card">
-            <h3>Language Assistance</h3>
-            <p>Support with understanding forms, instructions, and day-to-day communication needs.</p>
+            <h3 data-i18n="services.cardLanguageTitle">Language Assistance</h3>
+            <p data-i18n="services.cardLanguageBody">Support with understanding forms, instructions, and day-to-day communication needs.</p>
             <ul class="list">
-              <li>Document walkthroughs</li>
-              <li>Clear explanations</li>
-              <li>Respectful, patient guidance</li>
+              <li data-i18n="services.listLanguage1">Document walkthroughs</li>
+              <li data-i18n="services.listLanguage2">Clear explanations</li>
+              <li data-i18n="services.listLanguage3">Respectful, patient guidance</li>
             </ul>
           </article>
           <article class="card">
-            <h3>Document Guidance</h3>
-            <p>Non-attorney help organizing paperwork and knowing what information is needed.</p>
+            <h3 data-i18n="services.cardDocumentTitle">Document Guidance</h3>
+            <p data-i18n="services.cardDocumentBody">Non-attorney help organizing paperwork and knowing what information is needed.</p>
             <ul class="list">
-              <li>Checklist creation</li>
-              <li>Form preparation support</li>
-              <li>Next-step planning</li>
+              <li data-i18n="services.listDocument1">Checklist creation</li>
+              <li data-i18n="services.listDocument2">Form preparation support</li>
+              <li data-i18n="services.listDocument3">Next-step planning</li>
             </ul>
           </article>
         </div>
@@ -88,12 +94,12 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <p class="section-label">Process</p>
-            <h2>How to get started</h2>
+            <p class="section-label" data-i18n="services.processLabel">Process</p>
+            <h2 data-i18n="services.processTitle">How to get started</h2>
           </div>
         </div>
         <div class="highlight">
-          <p>
+          <p data-i18n="services.processBody">
             Reach out with the type of service you need, preferred time, and any key details. We will confirm
             your appointment and outline the required documents ahead of your visit.
           </p>
@@ -104,9 +110,14 @@
 
   <footer class="footer">
     <div class="container footer-content">
-      <p>Heritage Language &amp; Notary Solutions • Williamsburg, VA</p>
-      <p>Phone: (000) 000-0000 • Email: hello@example.com</p>
+      <p data-i18n="common.footerLine">Heritage Language &amp; Notary Solutions • Williamsburg, VA</p>
+      <p>
+        <span data-i18n="common.phoneLabel">Phone:</span> (000) 000-0000 •
+        <span data-i18n="common.emailLabel">Email:</span> hello@example.com
+      </p>
     </div>
   </footer>
+  <script src="assets/i18n.js"></script>
+  <script src="assets/app.js"></script>
 </body>
 </html>
