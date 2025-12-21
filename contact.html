@@ -10,19 +10,28 @@
   <header class="header">
     <div class="container nav">
       <a class="logo" href="index.html">Heritage Language &amp; Notary Solutions</a>
-      <nav class="nav-links" aria-label="Primary" data-i18n="common.navAriaLabel" data-i18n-attr="aria-label">
-        <a href="services.html" data-i18n="common.nav.services">Services</a>
-        <a href="about.html" data-i18n="common.nav.about">About</a>
-        <a href="faq.html" data-i18n="common.nav.faq">FAQ</a>
-        <a class="active" href="contact.html" data-i18n="common.nav.contact">Contact</a>
-      </nav>
-      <div class="nav-actions">
-        <div class="lang-toggle" role="group" aria-label="Language selection" data-i18n="common.languageToggleLabel" data-i18n-attr="aria-label">
-          <button class="lang-toggle__btn" type="button" data-lang="en" aria-pressed="false" data-i18n="common.languageToggleEnglish" data-i18n-attr="aria-label">EN</button>
-          <button class="lang-toggle__btn" type="button" data-lang="es" aria-pressed="false" data-i18n="common.languageToggleSpanish" data-i18n-attr="aria-label">ES</button>
-        </div>
-        <div class="nav-cta">
-          <a class="btn btn--primary" href="contact.html" data-i18n="common.bookAppointment">Book Appointment</a>
+      <button class="nav-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="nav-toggle__icon" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+      <div class="nav-menu" id="primary-navigation">
+        <nav class="nav-links" aria-label="Primary" data-i18n="common.navAriaLabel" data-i18n-attr="aria-label">
+          <a href="services.html" data-i18n="common.nav.services">Services</a>
+          <a href="about.html" data-i18n="common.nav.about">About</a>
+          <a href="faq.html" data-i18n="common.nav.faq">FAQ</a>
+          <a class="active" href="contact.html" data-i18n="common.nav.contact">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          <div class="lang-toggle" role="group" aria-label="Language selection" data-i18n="common.languageToggleLabel" data-i18n-attr="aria-label">
+            <button class="lang-toggle__btn" type="button" data-lang="en" aria-pressed="false" data-i18n="common.languageToggleEnglish" data-i18n-attr="aria-label">EN</button>
+            <button class="lang-toggle__btn" type="button" data-lang="es" aria-pressed="false" data-i18n="common.languageToggleSpanish" data-i18n-attr="aria-label">ES</button>
+          </div>
+          <div class="nav-cta">
+            <a class="btn btn--primary" href="contact.html" data-i18n="common.bookAppointment">Book Appointment</a>
+          </div>
         </div>
       </div>
     </div>

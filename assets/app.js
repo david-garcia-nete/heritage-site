@@ -74,8 +74,73 @@ const wireLanguageToggle = () => {
   });
 };
 
+const wireNavToggle = () => {
+  const toggleButton = document.querySelector(".nav-toggle");
+  if (!toggleButton) {
+    return;
+  }
+
+  const menuId = toggleButton.getAttribute("aria-controls");
+  const navMenu = menuId ? document.getElementById(menuId) : null;
+  if (!navMenu) {
+    return;
+  }
+
+  const mobileQuery = window.matchMedia("(max-width: 768px)");
+
+  const setMenuState = (isOpen) => {
+    navMenu.classList.toggle("is-open", isOpen);
+    toggleButton.setAttribute("aria-expanded", String(isOpen));
+  };
+
+  const closeMenu = () => setMenuState(false);
+  const toggleMenu = () => setMenuState(!navMenu.classList.contains("is-open"));
+
+  toggleButton.addEventListener("click", (event) => {
+    event.stopPropagation();
+    toggleMenu();
+  });
+
+  navMenu.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      if (mobileQuery.matches) {
+        closeMenu();
+      }
+    });
+  });
+
+  document.addEventListener("click", (event) => {
+    if (!mobileQuery.matches) {
+      return;
+    }
+
+    if (!navMenu.contains(event.target) && !toggleButton.contains(event.target)) {
+      closeMenu();
+    }
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      closeMenu();
+    }
+  });
+
+  const handleViewportChange = (event) => {
+    if (!event.matches) {
+      closeMenu();
+    }
+  };
+
+  if (typeof mobileQuery.addEventListener === "function") {
+    mobileQuery.addEventListener("change", handleViewportChange);
+  } else if (typeof mobileQuery.addListener === "function") {
+    mobileQuery.addListener(handleViewportChange);
+  }
+};
+
 document.addEventListener("DOMContentLoaded", () => {
   const initialLanguage = getLanguage();
   setLanguage(initialLanguage);
   wireLanguageToggle();
+  wireNavToggle();
 });
