@@ -461,6 +461,21 @@ img {
   margin-bottom: 0.9rem;
 }
 
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+}
+
+.social-link__icon {
+  flex: none;
+}
+
+.profile__links {
+  margin-top: 1.4rem;
+}
+
 .details {
   display: grid;
   gap: 0.7rem;
