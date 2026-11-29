@@ -434,6 +434,59 @@ img {
   text-align: center;
 }
 
+[hidden] {
+  display: none !important;
+}
+
+.profile {
+  display: grid;
+  gap: 2rem;
+  align-items: start;
+}
+
+.profile__photo {
+  width: 100%;
+  max-width: 260px;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-soft);
+}
+
+.profile__credential {
+  color: var(--text-100) !important;
+  font-weight: 600;
+  margin-bottom: 0.9rem;
+}
+
+.details {
+  display: grid;
+  gap: 0.7rem;
+  margin-top: 1.4rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--border-subtle);
+  max-width: 720px;
+}
+
+.details dt {
+  color: var(--gold-500);
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.details dd {
+  color: var(--text-200);
+}
+
+@media (min-width: 700px) {
+  .profile {
+    grid-template-columns: 260px minmax(0, 1fr);
+  }
+}
+
 .form {
   display: grid;
   gap: 1.2rem;

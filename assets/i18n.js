@@ -8,7 +8,9 @@ const translations = {
         contact: "Contact"
       },
       bookAppointment: "Book Appointment",
-      callText: "Call / Text",
+      call: "Call (757) 715-9262",
+      text: "Text (757) 715-9262",
+      independent: "Independent business. Not affiliated with any court or government agency.",
       askQuestion: "Ask a Question",
       navAriaLabel: "Primary",
       footerLine: "Heritage Language & Notary Solutions • Williamsburg, VA",
@@ -44,6 +46,23 @@ const translations = {
       approachLabel: "Heritage Approach",
       approachTitle: "Local, discreet, and client-focused.",
       approachBody: "Serving Williamsburg and surrounding communities, we prioritize respectful communication, flexible scheduling, and a calm experience that puts your needs first."
+    },
+    // About Elena (home + about pages). Bio is a DRAFT for Elena to review.
+    // TODO: fill in expirationValue, hoursValue, feesValue (here and in "es" below), then remove the
+    // "hidden" attribute from the matching rows in index.html and about.html.
+    elena: {
+      label: "About Elena",
+      title: "Meet Elena Garcia",
+      credential: "Commissioned Notary Public, Commonwealth of Virginia",
+      bio: "Hi, I'm Elena Garcia, a commissioned Virginia Notary Public based in Williamsburg. Spanish is my first language. I learned English as an adult here in the United States, so I know how stressful paperwork can be in a second language. I've worked as a Spanish-English court interpreter and spent years caring for children and older adults, and I bring that same patience and care to every appointment.",
+      locationLabel: "Where we meet",
+      locationValue: "By appointment. Mobile appointments available in Williamsburg and nearby areas.", // TODO: confirm
+      expirationLabel: "Commission expires",
+      expirationValue: "", // TODO: commission expiration date (row hidden until filled)
+      hoursLabel: "Hours",
+      hoursValue: "", // TODO: hours (row hidden until filled)
+      feesLabel: "Fees",
+      feesValue: "" // TODO: fees (row hidden until filled)
     },
     services: {
       heroLabel: "Services",
@@ -142,7 +161,9 @@ const translations = {
         contact: "Contacto"
       },
       bookAppointment: "Reservar cita",
-      callText: "Llamar / Enviar SMS",
+      call: "Llamar al (757) 715-9262",
+      text: "Enviar mensaje al (757) 715-9262",
+      independent: "Negocio independiente. Sin afiliación con ningún tribunal ni agencia gubernamental.",
       askQuestion: "Hacer una pregunta",
       navAriaLabel: "Principal",
       footerLine: "Heritage Language & Notary Solutions • Williamsburg, VA",
@@ -178,6 +199,22 @@ const translations = {
       approachLabel: "Enfoque Heritage",
       approachTitle: "Local, discreto y centrado en el cliente.",
       approachBody: "Al servicio de Williamsburg y comunidades cercanas, priorizamos la comunicación respetuosa, la programación flexible y una experiencia tranquila que pone sus necesidades primero."
+    },
+    // Sobre Elena. BORRADOR para que Elena lo revise. "Notary Public" is deliberately left in English:
+    // Va. Code 47.1-15.1 bars non-attorney notaries from advertising as "notario"/"notario publico".
+    elena: {
+      label: "Sobre Elena",
+      title: "Conozca a Elena Garcia",
+      credential: "Notary Public comisionada por la Mancomunidad de Virginia",
+      bio: "Hola, soy Elena Garcia, Notary Public comisionada en Virginia, y atiendo en Williamsburg. El español es mi lengua materna. Aprendí inglés ya de adulta, aquí en Estados Unidos, así que sé muy bien lo estresante que puede ser el papeleo en un segundo idioma. He trabajado como intérprete judicial de español e inglés y dediqué muchos años al cuidado de niños y adultos mayores. Esa misma paciencia y ese mismo cariño los llevo a cada cita.",
+      locationLabel: "Dónde nos reunimos",
+      locationValue: "Solo con cita previa. También puedo ir a donde usted esté, en Williamsburg y sus alrededores.", // TODO: confirm
+      expirationLabel: "Vencimiento de la comisión",
+      expirationValue: "", // TODO: fecha de vencimiento (row hidden until filled)
+      hoursLabel: "Horario",
+      hoursValue: "", // TODO: horario (row hidden until filled)
+      feesLabel: "Tarifas",
+      feesValue: "" // TODO: tarifas (row hidden until filled)
     },
     services: {
       heroLabel: "Servicios",

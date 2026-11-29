@@ -54,6 +54,49 @@
       </div>
     </section>
 
+    <!-- ===== About Elena =====
+         TODO(photo): replace assets/elena-placeholder.svg with a real photo of Elena
+                      (e.g. assets/elena.jpg, square, at least 600x600). Keep alt="Elena Garcia".
+         TODO(review): bio text is a draft for Elena to review (EN + ES live in assets/i18n.js under "elena").
+         TODO(details): the rows marked hidden below (commission expiration, hours, fees) stay hidden
+                      until filled in. Fill the value here AND in assets/i18n.js (en + es), then remove
+                      the "hidden" attribute from that row. -->
+    <section class="section" id="about-elena">
+      <div class="container">
+        <div class="profile">
+          <img class="profile__photo" src="assets/elena-placeholder.svg" alt="Elena Garcia" width="400" height="400" />
+          <div class="profile__body">
+            <p class="section-label" data-i18n="elena.label">About Elena</p>
+            <h2 data-i18n="elena.title">Meet Elena Garcia</h2>
+            <p class="profile__credential" data-i18n="elena.credential">Commissioned Notary Public, Commonwealth of Virginia</p>
+            <p data-i18n="elena.bio">Hi, I'm Elena Garcia, a commissioned Virginia Notary Public based in Williamsburg. Spanish is my first language. I learned English as an adult here in the United States, so I know how stressful paperwork can be in a second language. I've worked as a Spanish-English court interpreter and spent years caring for children and older adults, and I bring that same patience and care to every appointment.</p>
+            <dl class="details">
+              <div class="details__row">
+                <!-- TODO: confirm where Elena meets clients (mobile / by appointment) -->
+                <dt data-i18n="elena.locationLabel">Where we meet</dt>
+                <dd data-i18n="elena.locationValue">By appointment. Mobile appointments available in Williamsburg and nearby areas.</dd>
+              </div>
+              <div class="details__row" hidden>
+                <!-- TODO: commission expiration date -->
+                <dt data-i18n="elena.expirationLabel">Commission expires</dt>
+                <dd data-i18n="elena.expirationValue"></dd>
+              </div>
+              <div class="details__row" hidden>
+                <!-- TODO: hours -->
+                <dt data-i18n="elena.hoursLabel">Hours</dt>
+                <dd data-i18n="elena.hoursValue"></dd>
+              </div>
+              <div class="details__row" hidden>
+                <!-- TODO: fees -->
+                <dt data-i18n="elena.feesLabel">Fees</dt>
+                <dd data-i18n="elena.feesValue"></dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="section section--alt">
       <div class="container">
         <div class="section-header">
