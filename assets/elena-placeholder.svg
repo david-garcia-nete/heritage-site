@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Elena Garcia">
-  <!-- Neutral placeholder portrait. Replace with a real photo of Elena (see TODO in index.html / about.html). -->
-  <rect width="400" height="400" fill="#1c3563"/>
-  <circle cx="200" cy="200" r="150" fill="#24406f"/>
-  <circle cx="200" cy="160" r="62" fill="#7cc7e6" opacity="0.55"/>
-  <path d="M82 400c0-76 52-128 118-128s118 52 118 128z" fill="#7cc7e6" opacity="0.55"/>
-</svg>
