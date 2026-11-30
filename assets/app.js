@@ -97,7 +97,7 @@ const wireNavToggle = () => {
     return;
   }
 
-  const mobileQuery = window.matchMedia("(max-width: 768px)");
+  const mobileQuery = window.matchMedia("(max-width: 1119px)");
 
   const setMenuState = (isOpen) => {
     navMenu.classList.toggle("is-open", isOpen);
