@@ -88,7 +88,7 @@ const translations = {
         "Spanish–English interpreting at your notary appointment: free",
         "Spanish–English document translation: from $25 per page"
       ],
-      feesNote: "Fees are set by Virginia law; travel fees are agreed before the appointment."
+      feesNote: "The notarization fee is set by Virginia law; travel fees are agreed before the appointment."
     },
     services: {
       heroLabel: "Services",
@@ -258,7 +258,7 @@ const translations = {
         "Interpretación español-inglés durante su cita: gratis",
         "Traducción de documentos español-inglés: desde $25 por página"
       ],
-      feesNote: "Las tarifas siguen la ley de Virginia; el cargo por traslado se acuerda antes de la cita."
+      feesNote: "La tarifa de notarización sigue la ley de Virginia; el cargo por traslado se acuerda antes de la cita."
     },
     services: {
       heroLabel: "Servicios",
