@@ -56,6 +56,17 @@ const applyTranslations = (lang) => {
 
     element.textContent = translation;
   });
+
+  // Attributes translated alongside an element's own text, e.g.
+  // data-i18n-aria-label="contact.callAria" or data-i18n-alt="elena.photoAlt".
+  ["aria-label", "alt"].forEach((attr) => {
+    document.querySelectorAll(`[data-i18n-${attr}]`).forEach((element) => {
+      const translation = getTranslation(lang, element.getAttribute(`data-i18n-${attr}`));
+      if (translation) {
+        element.setAttribute(attr, translation);
+      }
+    });
+  });
 };
 
 const updateToggleState = (lang) => {
