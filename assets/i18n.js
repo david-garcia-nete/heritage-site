@@ -42,6 +42,13 @@ const translations = {
         about: "About | Heritage Notary VA",
         faq: "FAQ | Heritage Notary VA",
         contact: "Contact | Heritage Notary VA"
+      },
+      description: {
+        home: "Heritage Notary VA offers mobile Notary Public services and Spanish-English language support in Williamsburg and James City County, VA. By appointment only.",
+        services: "Notary Public services, Spanish-English language support, and help organizing documents (not legal advice) in Williamsburg, VA. By appointment only.",
+        about: "Meet Elena Garcia, a commissioned Virginia Notary Public who speaks Spanish and English, serving Williamsburg and James City County, VA.",
+        faq: "Answers to common questions about appointments with Heritage Notary VA in Williamsburg, VA: what to bring and how to book.",
+        contact: "Call, text, or email Heritage Notary VA at (757) 715-9262 to book a Notary Public appointment in Williamsburg, VA. Weekday evenings and Saturdays."
       }
     },
     home: {
@@ -212,6 +219,13 @@ const translations = {
         about: "Acerca de | Heritage Notary VA",
         faq: "Preguntas frecuentes | Heritage Notary VA",
         contact: "Contacto | Heritage Notary VA"
+      },
+      description: {
+        home: "Heritage Notary VA ofrece servicios de Notary Public a domicilio y apoyo lingüístico en español e inglés en Williamsburg y James City County, VA. Solo con cita previa.",
+        services: "Servicios de Notary Public, apoyo lingüístico en español e inglés y ayuda para organizar documentos (no es asesoría legal) en Williamsburg, VA. Solo con cita previa.",
+        about: "Conozca a Elena Garcia, Notary Public comisionada en Virginia y bilingüe en español e inglés, que atiende en Williamsburg y James City County, VA.",
+        faq: "Respuestas a preguntas comunes sobre las citas con Heritage Notary VA en Williamsburg, VA: qué traer y cómo reservar.",
+        contact: "Llame, envíe un mensaje o escriba a Heritage Notary VA al (757) 715-9262 para reservar una cita de Notary Public en Williamsburg, VA. Tardes entre semana y sábados."
       }
     },
     home: {
