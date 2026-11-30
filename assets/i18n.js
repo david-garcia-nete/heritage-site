@@ -28,7 +28,7 @@ const translations = {
       independent: "Independent business. Not affiliated with any court or government agency.",
       askQuestion: "Ask a Question",
       navAriaLabel: "Primary",
-      footerLine: "Heritage Language & Notary Solutions • Williamsburg, VA",
+      footerLine: "Heritage Notary VA • Williamsburg, VA",
       phoneLabel: "Phone:",
       emailLabel: "Email:",
       languageToggleLabel: "Language selection",
@@ -37,17 +37,17 @@ const translations = {
     },
     meta: {
       title: {
-        home: "Heritage Language & Notary Solutions | Williamsburg, VA",
-        services: "Services | Heritage Language & Notary Solutions",
-        about: "About | Heritage Language & Notary Solutions",
-        faq: "FAQ | Heritage Language & Notary Solutions",
-        contact: "Contact | Heritage Language & Notary Solutions"
+        home: "Heritage Notary VA | Williamsburg, VA",
+        services: "Services | Heritage Notary VA",
+        about: "About | Heritage Notary VA",
+        faq: "FAQ | Heritage Notary VA",
+        contact: "Contact | Heritage Notary VA"
       }
     },
     home: {
       heroLabel: "Williamsburg, VA",
       heroTitle: "Trusted support for notary and language needs.",
-      heroSubtitle: "Heritage Language & Notary Solutions delivers steady, respectful guidance for everyday documents, communication, and appointments.",
+      heroSubtitle: "Heritage Notary VA delivers steady, respectful guidance for everyday documents, communication, and appointments.",
       heroAside: "Expect a calm, organized experience with clear next steps. We focus on preparation, timing, and details so you can move forward confidently.",
       servicesLabel: "Services",
       servicesTitle: "Services built for clarity and confidence.",
@@ -198,7 +198,7 @@ const translations = {
       independent: "Negocio independiente. Sin afiliación con ningún tribunal ni agencia gubernamental.",
       askQuestion: "Hacer una pregunta",
       navAriaLabel: "Principal",
-      footerLine: "Heritage Language & Notary Solutions • Williamsburg, VA",
+      footerLine: "Heritage Notary VA • Williamsburg, VA",
       phoneLabel: "Teléfono:",
       emailLabel: "Correo:",
       languageToggleLabel: "Selección de idioma",
@@ -207,17 +207,17 @@ const translations = {
     },
     meta: {
       title: {
-        home: "Heritage Language & Notary Solutions | Williamsburg, VA",
-        services: "Servicios | Heritage Language & Notary Solutions",
-        about: "Acerca de | Heritage Language & Notary Solutions",
-        faq: "Preguntas frecuentes | Heritage Language & Notary Solutions",
-        contact: "Contacto | Heritage Language & Notary Solutions"
+        home: "Heritage Notary VA | Williamsburg, VA",
+        services: "Servicios | Heritage Notary VA",
+        about: "Acerca de | Heritage Notary VA",
+        faq: "Preguntas frecuentes | Heritage Notary VA",
+        contact: "Contacto | Heritage Notary VA"
       }
     },
     home: {
       heroLabel: "Williamsburg, VA",
       heroTitle: "Apoyo confiable con servicios de Notary Public e idioma.",
-      heroSubtitle: "Heritage Language & Notary Solutions ofrece orientación constante y respetuosa para documentos cotidianos, comunicación y citas.",
+      heroSubtitle: "Heritage Notary VA ofrece orientación constante y respetuosa para documentos cotidianos, comunicación y citas.",
       heroAside: "Espere una experiencia tranquila y organizada con próximos pasos claros. Nos enfocamos en la preparación, el tiempo y los detalles para que avance con confianza.",
       servicesLabel: "Servicios",
       servicesTitle: "Servicios diseñados para brindar claridad y confianza.",
