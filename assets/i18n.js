@@ -1,7 +1,7 @@
 // Elena's commission expiration date. THIS IS THE ONE PLACE TO CHANGE IT: both languages are
 // formatted from it. (index.html and about.html also carry a plain-text English fallback that is
 // only seen if JavaScript is off; search for "Commission expires" there if you want to match it.)
-const COMMISSION_EXPIRES = "2028-06-29"; // YYYY-MM-DD -- TODO: confirm against the certificate
+const COMMISSION_EXPIRES = "2028-06-30"; // YYYY-MM-DD -- TODO: confirm against the certificate
 
 const formatCommissionDate = (locale) => {
   const [year, month, day] = COMMISSION_EXPIRES.split("-").map(Number);
