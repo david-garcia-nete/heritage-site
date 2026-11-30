@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title data-i18n="meta.title.about">About | Heritage Language &amp; Notary Solutions</title>
-  <link rel="stylesheet" href="styles.css?v=20261129d" />
+  <link rel="stylesheet" href="styles.css?v=20261129e" />
 </head>
 <body>
   <header class="header">
@@ -56,9 +56,8 @@
 
     <!-- ===== About Elena =====
          TODO(review): bio text is a draft for Elena to review (EN + ES live in assets/i18n.js under "elena").
-         TODO(details): the rows marked hidden below (commission expiration, hours, fees) stay hidden
-                      until filled in. Fill the value here AND in assets/i18n.js (en + es), then remove
-                      the "hidden" attribute from that row. -->
+         Details (commission expiration, hours, fees): the text shown comes from assets/i18n.js
+                      (en + es); what is written in the rows below is only the no-JavaScript fallback. -->
     <section class="section" id="about-elena">
       <div class="container">
         <div class="profile">
@@ -74,20 +73,33 @@
                 <dt data-i18n="elena.locationLabel">Where we meet</dt>
                 <dd data-i18n="elena.locationValue">By appointment. Mobile appointments available in Williamsburg and nearby areas.</dd>
               </div>
-              <div class="details__row" hidden>
-                <!-- TODO: commission expiration date -->
+              <div class="details__row">
+                <!-- Fallback text only; the live value comes from COMMISSION_EXPIRES in assets/i18n.js -->
                 <dt data-i18n="elena.expirationLabel">Commission expires</dt>
-                <dd data-i18n="elena.expirationValue"></dd>
+                <dd data-i18n="elena.expirationValue">June 29, 2028</dd>
               </div>
-              <div class="details__row" hidden>
-                <!-- TODO: hours -->
+              <div class="details__row">
                 <dt data-i18n="elena.hoursLabel">Hours</dt>
-                <dd data-i18n="elena.hoursValue"></dd>
+                <dd>
+                  <p class="details__note" data-i18n="elena.hoursNote">By appointment only.</p>
+                  <ul class="details__list" data-i18n="elena.hoursValue">
+                    <li>Weekdays, 6:00–8:00 PM</li>
+                    <li>Saturday, 10:00 AM–4:00 PM</li>
+                    <li>Sunday, closed</li>
+                  </ul>
+                </dd>
               </div>
-              <div class="details__row" hidden>
-                <!-- TODO: fees -->
+              <div class="details__row">
                 <dt data-i18n="elena.feesLabel">Fees</dt>
-                <dd data-i18n="elena.feesValue"></dd>
+                <dd>
+                  <ul class="details__list" data-i18n="elena.feesValue">
+                    <li>Notarization: $10 per notarial act, per signer (Virginia maximum)</li>
+                    <li>Mobile travel fee, agreed before the appointment: Williamsburg &amp; James City County $25; Yorktown, York County &amp; Newport News $40; farther locations quoted in advance</li>
+                    <li>Spanish–English interpreting at your notary appointment: free</li>
+                    <li>Spanish–English document translation: from $25 per page</li>
+                  </ul>
+                  <p class="details__note" data-i18n="elena.feesNote">Fees are set by Virginia law; travel fees are agreed before the appointment.</p>
+                </dd>
               </div>
             </dl>
             <p class="profile__links">
@@ -158,7 +170,7 @@
       </a>
     </div>
   </footer>
-  <script src="assets/i18n.js?v=20261129d"></script>
-  <script src="assets/app.js?v=20261129d"></script>
+  <script src="assets/i18n.js?v=20261129e"></script>
+  <script src="assets/app.js?v=20261129e"></script>
 </body>
 </html>

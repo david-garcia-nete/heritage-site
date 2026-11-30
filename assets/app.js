@@ -40,7 +40,19 @@ const applyTranslations = (lang) => {
   elements.forEach((element) => {
     const key = element.dataset.i18n;
     const translation = getTranslation(lang, key);
-    if (!translation) {
+    if (!translation || translation.length === 0) {
+      return;
+    }
+
+    // Array values (hours, fees) render as one <li> per entry inside a <ul>/<ol>.
+    if (Array.isArray(translation)) {
+      element.replaceChildren(
+        ...translation.map((item) => {
+          const li = document.createElement("li");
+          li.textContent = item;
+          return li;
+        })
+      );
       return;
     }
 

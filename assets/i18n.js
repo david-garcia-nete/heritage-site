@@ -1,3 +1,15 @@
+// Elena's commission expiration date. THIS IS THE ONE PLACE TO CHANGE IT: both languages are
+// formatted from it. (index.html and about.html also carry a plain-text English fallback that is
+// only seen if JavaScript is off; search for "Commission expires" there if you want to match it.)
+const COMMISSION_EXPIRES = "2028-06-29"; // YYYY-MM-DD -- TODO: confirm against the certificate
+
+const formatCommissionDate = (locale) => {
+  const [year, month, day] = COMMISSION_EXPIRES.split("-").map(Number);
+  return new Intl.DateTimeFormat(locale, { dateStyle: "long", timeZone: "UTC" }).format(
+    new Date(Date.UTC(year, month - 1, day))
+  );
+};
+
 const translations = {
   en: {
     common: {
@@ -51,8 +63,7 @@ const translations = {
       approachBody: "Serving Williamsburg and surrounding communities, we prioritize respectful communication, flexible scheduling, and a calm experience that puts your needs first."
     },
     // About Elena (home + about pages). Bio is a DRAFT for Elena to review.
-    // TODO: fill in expirationValue, hoursValue, feesValue (here and in "es" below), then remove the
-    // "hidden" attribute from the matching rows in index.html and about.html.
+    // hoursValue / feesValue are arrays: app.js renders one <li> per entry. Keep "es" below in sync.
     elena: {
       label: "About Elena",
       title: "Meet Elena Garcia",
@@ -62,11 +73,22 @@ const translations = {
       locationLabel: "Where we meet",
       locationValue: "By appointment. Mobile appointments available in Williamsburg and nearby areas.", // TODO: confirm
       expirationLabel: "Commission expires",
-      expirationValue: "", // TODO: commission expiration date (row hidden until filled)
+      expirationValue: formatCommissionDate("en-US"), // from COMMISSION_EXPIRES at the top of this file
       hoursLabel: "Hours",
-      hoursValue: "", // TODO: hours (row hidden until filled)
+      hoursNote: "By appointment only.",
+      hoursValue: [
+        "Weekdays, 6:00–8:00 PM",
+        "Saturday, 10:00 AM–4:00 PM",
+        "Sunday, closed"
+      ],
       feesLabel: "Fees",
-      feesValue: "" // TODO: fees (row hidden until filled)
+      feesValue: [
+        "Notarization: $10 per notarial act, per signer (Virginia maximum)",
+        "Mobile travel fee, agreed before the appointment: Williamsburg & James City County $25; Yorktown, York County & Newport News $40; farther locations quoted in advance",
+        "Spanish–English interpreting at your notary appointment: free",
+        "Spanish–English document translation: from $25 per page"
+      ],
+      feesNote: "Fees are set by Virginia law; travel fees are agreed before the appointment."
     },
     services: {
       heroLabel: "Services",
@@ -221,11 +243,22 @@ const translations = {
       locationLabel: "Dónde nos reunimos",
       locationValue: "Solo con cita previa. También puedo ir a donde usted esté, en Williamsburg y sus alrededores.", // TODO: confirm
       expirationLabel: "Vencimiento de la comisión",
-      expirationValue: "", // TODO: fecha de vencimiento (row hidden until filled)
+      expirationValue: formatCommissionDate("es-US"), // from COMMISSION_EXPIRES at the top of this file
       hoursLabel: "Horario",
-      hoursValue: "", // TODO: horario (row hidden until filled)
+      hoursNote: "Solo con cita previa.",
+      hoursValue: [
+        "Lunes a viernes, 6:00–8:00 p. m.",
+        "Sábado, 10:00 a. m.–4:00 p. m.",
+        "Domingo, cerrado"
+      ],
       feesLabel: "Tarifas",
-      feesValue: "" // TODO: tarifas (row hidden until filled)
+      feesValue: [
+        "Notarización: $10 por acto notarial, por firmante (máximo permitido en Virginia)",
+        "Cargo por traslado, acordado antes de la cita: Williamsburg y James City County $25; Yorktown, York County y Newport News $40; otras zonas, cotización previa",
+        "Interpretación español-inglés durante su cita: gratis",
+        "Traducción de documentos español-inglés: desde $25 por página"
+      ],
+      feesNote: "Las tarifas siguen la ley de Virginia; el cargo por traslado se acuerda antes de la cita."
     },
     services: {
       heroLabel: "Servicios",
